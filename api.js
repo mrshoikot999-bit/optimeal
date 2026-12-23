@@ -1,5 +1,5 @@
 // Connects index.html to the Flask backend. Change this to your Render URL.
-const API_URL = 'https://YOUR-APP.onrender.com';
+const API_URL = 'https://optimeal-9tgj.onrender.com';
 let authToken = '';
 
 async function call(path, method = 'GET', data) {
